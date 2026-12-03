@@ -1,16 +1,16 @@
 {
-  "version": "0.9.10",
-  "date": "2026-12-01T10:05:55.000Z",
-  "notes": "POS Plus 0.9.10 — Tiko accueille les nouveaux commerces, l'espace propriétaire s'ouvre dans l'application, et l'installation Windows ne bute plus sur WebView2.\n\nPremier lancement : Tiko demande ce que le commerce veut régler en premier (bénéfice, stock, crédits clients, caisse et employés, factures, suivi à distance), montre pour chaque point l'écran qui s'en occupe, puis présente la formule Local, gratuite, et les abonnements Essentiel et Multi. Rien ne change pour un poste déjà configuré.\n\nEspace propriétaire : il s'ouvre dans la fenêtre de POS Plus, avec une connexion par code à six chiffres reçu par e-mail, et revient à la caisse en un clic ; le commerce du poste y est repéré (« Ce PC »).\n\nFormule gratuite : quand la formule Local atteint sa limite (produits, clients, comptes), une fenêtre l'explique et mène aux formules.\n\nWindows : si le composant Microsoft Edge WebView2 manque, l'installateur le dit et propose de le télécharger et de l'installer ; sinon, ou en cas d'échec, il ouvre la marche à suivre (posplus.pro/telecharger#webview2) et POS Plus s'installe quand même. Au lancement, un WebView2 manquant est signalé en français, avec la même page, au lieu d'un message en anglais.\n\n.dmg Apple Silicon et Intel signés Developer ID et notarisés par Apple ; installateur NSIS Windows (binaire non signé, SmartScreen : Informations complémentaires > Exécuter quand même).",
+  "version": "0.9.11",
+  "date": "2026-12-03T21:10:00.000Z",
+  "notes": "POS Plus 0.9.11 — renommer le commerce met à jour toutes les caisses, et le ticket peut sortir automatiquement ou seulement quand le caissier le demande.\n\nRenommage : changer le nom du commerce dans l'espace propriétaire (ou la console d'administration) met désormais à jour l'identité imprimée sur les tickets de toutes les caisses raccordées. Le nom affiché et le nom imprimé ne divergent plus.\n\nTicket : chaque poste peut imprimer automatiquement le ticket après chaque vente (réglage allumé par défaut, Paramètres → Matériel). Coupé, une case « Imprimer le ticket de cette vente » apparaît à l'encaissement : rien ne sort si le client refuse le papier. Le réglage vaut pour la caisse, le restaurant (table et comptoir) et la clinique. Sans ticket, le tiroir-caisse s'ouvre quand même si la thermique en est équipée.\n\n.dmg Apple Silicon et Intel signés Developer ID et notarisés par Apple ; installateur NSIS Windows (binaire non signé, SmartScreen : Informations complémentaires > Exécuter quand même).",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.10_x64-setup.exe"
+      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.11_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.10_aarch64.dmg"
+      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.11_aarch64.dmg"
     },
     "darwin-x86_64": {
-      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.10_x64.dmg"
+      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.11_x64.dmg"
     }
   }
 }
