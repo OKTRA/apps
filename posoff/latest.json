@@ -1,16 +1,16 @@
 {
-  "version": "0.9.13",
-  "date": "2026-12-23T10:40:59.000Z",
-  "notes": "POS Plus 0.9.13 — des écrans plus simples, et le module Transfert & change.\n\nDes écrans plus simples : le menu passe à gauche, rangé par familles (Vendre, Stock, Argent). Le nouvel accueil dit quoi faire maintenant, montre les ventes du jour et ouvre d'un geste les actions courantes : vendre, ajouter un produit, recevoir de la marchandise. Une barre « Que voulez-vous faire ? » retrouve n'importe quel écran. Rien n'est à refaire : vos produits, vos ventes et vos réglages restent en place.\n\nTransfert & change (module complémentaire, activé par OKTRA) : dépôts et retraits par opérateur, vente et achat de devises, dépôts et prêts des clients, transferts entre agences, reçus et alertes. Le module a son propre coffre, séparé de la caisse du commerce.\n\nCorrigé : annuler le règlement ou l'avance d'un ouvrier fonctionne de nouveau (le geste était refusé en 0.9.12).\n\n.dmg Apple Silicon et Intel signés Developer ID et notarisés par Apple ; installateur NSIS Windows (binaire non signé, SmartScreen : Informations complémentaires > Exécuter quand même).",
+  "version": "0.9.14",
+  "date": "2026-12-23T22:17:50.000Z",
+  "notes": "POS Plus 0.9.14 — Transfert & change : un guichet, sans la caisse.\n\nSi le module Transfert & change est activé sur votre compte, POS Plus s'ouvre directement dessus. Le menu ne garde que Transfert & change, Clients, Dépenses, Paramètres et la Comptabilité (si elle est activée). La caisse, la facturation, le stock, les achats et les autres modules sont masqués ; rien n'est supprimé. Les dépenses en espèces sortent du coffre du module.\n\nDevise sur l'opération : au dépôt ou au retrait, choisissez la devise (vers la Chine, par exemple). Le taux de vos réglages est proposé et le montant en devise s'imprime sur le reçu. Les montants en FCFA ne changent pas.\n\nReçu A4 : une page entière, sans souche, en plus du reçu A5 (client + souche) et du ticket thermique.\n\n.dmg Apple Silicon et Intel signés Developer ID et notarisés par Apple ; installateur NSIS Windows (binaire non signé, SmartScreen : Informations complémentaires > Exécuter quand même).",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.13_x64-setup.exe"
+      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.14_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.13_aarch64.dmg"
+      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.14_aarch64.dmg"
     },
     "darwin-x86_64": {
-      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.13_x64.dmg"
+      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.14_x64.dmg"
     }
   }
 }
