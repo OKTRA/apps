@@ -1,16 +1,16 @@
 {
-  "version": "0.9.11",
-  "date": "2026-12-03T21:10:00.000Z",
-  "notes": "POS Plus 0.9.11 — renommer le commerce met à jour toutes les caisses, et le ticket peut sortir automatiquement ou seulement quand le caissier le demande.\n\nRenommage : changer le nom du commerce dans l'espace propriétaire (ou la console d'administration) met désormais à jour l'identité imprimée sur les tickets de toutes les caisses raccordées. Le nom affiché et le nom imprimé ne divergent plus.\n\nTicket : chaque poste peut imprimer automatiquement le ticket après chaque vente (réglage allumé par défaut, Paramètres → Matériel). Coupé, une case « Imprimer le ticket de cette vente » apparaît à l'encaissement : rien ne sort si le client refuse le papier. Le réglage vaut pour la caisse, le restaurant (table et comptoir) et la clinique. Sans ticket, le tiroir-caisse s'ouvre quand même si la thermique en est équipée.\n\n.dmg Apple Silicon et Intel signés Developer ID et notarisés par Apple ; installateur NSIS Windows (binaire non signé, SmartScreen : Informations complémentaires > Exécuter quand même).",
+  "version": "0.9.13",
+  "date": "2026-12-23T10:40:59.000Z",
+  "notes": "POS Plus 0.9.13 — des écrans plus simples, et le module Transfert & change.\n\nDes écrans plus simples : le menu passe à gauche, rangé par familles (Vendre, Stock, Argent). Le nouvel accueil dit quoi faire maintenant, montre les ventes du jour et ouvre d'un geste les actions courantes : vendre, ajouter un produit, recevoir de la marchandise. Une barre « Que voulez-vous faire ? » retrouve n'importe quel écran. Rien n'est à refaire : vos produits, vos ventes et vos réglages restent en place.\n\nTransfert & change (module complémentaire, activé par OKTRA) : dépôts et retraits par opérateur, vente et achat de devises, dépôts et prêts des clients, transferts entre agences, reçus et alertes. Le module a son propre coffre, séparé de la caisse du commerce.\n\nCorrigé : annuler le règlement ou l'avance d'un ouvrier fonctionne de nouveau (le geste était refusé en 0.9.12).\n\n.dmg Apple Silicon et Intel signés Developer ID et notarisés par Apple ; installateur NSIS Windows (binaire non signé, SmartScreen : Informations complémentaires > Exécuter quand même).",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.11_x64-setup.exe"
+      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.13_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.11_aarch64.dmg"
+      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.13_aarch64.dmg"
     },
     "darwin-x86_64": {
-      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.11_x64.dmg"
+      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.13_x64.dmg"
     }
   }
 }
