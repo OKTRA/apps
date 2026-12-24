@@ -1,16 +1,16 @@
 {
-  "version": "0.9.14",
-  "date": "2026-12-23T22:17:50.000Z",
-  "notes": "POS Plus 0.9.14 — Transfert & change : un guichet, sans la caisse.\n\nSi le module Transfert & change est activé sur votre compte, POS Plus s'ouvre directement dessus. Le menu ne garde que Transfert & change, Clients, Dépenses, Paramètres et la Comptabilité (si elle est activée). La caisse, la facturation, le stock, les achats et les autres modules sont masqués ; rien n'est supprimé. Les dépenses en espèces sortent du coffre du module.\n\nDevise sur l'opération : au dépôt ou au retrait, choisissez la devise (vers la Chine, par exemple). Le taux de vos réglages est proposé et le montant en devise s'imprime sur le reçu. Les montants en FCFA ne changent pas.\n\nReçu A4 : une page entière, sans souche, en plus du reçu A5 (client + souche) et du ticket thermique.\n\n.dmg Apple Silicon et Intel signés Developer ID et notarisés par Apple ; installateur NSIS Windows (binaire non signé, SmartScreen : Informations complémentaires > Exécuter quand même).",
+  "version": "0.9.15",
+  "date": "2026-12-24T00:36:19.000Z",
+  "notes": "POS Plus 0.9.15 — au guichet Transfert & change, la Paie revient.\n\n**Paie au guichet** : avec le module Transfert & change, la Paie s'ouvre de nouveau à côté de la Comptabilité, quand votre forfait la contient. Vos salariés et vos bulletins sont restés en place.\n\n**Coffre** : un salaire ou une avance payés en espèces sortent du coffre du module ; annuler l'avance l'y remet. Par la banque ou le mobile money, le coffre ne bouge pas.\n\n.dmg Apple Silicon et Intel signés Developer ID et notarisés par Apple ; installateur NSIS Windows (binaire non signé, SmartScreen : Informations complémentaires > Exécuter quand même).",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.14_x64-setup.exe"
+      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.15_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.14_aarch64.dmg"
+      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.15_aarch64.dmg"
     },
     "darwin-x86_64": {
-      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.14_x64.dmg"
+      "url": "https://posplus.pro/installateurs/POS-Plus_0.9.15_x64.dmg"
     }
   }
 }
