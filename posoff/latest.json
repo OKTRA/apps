@@ -1,16 +1,16 @@
 {
-  "version": "0.9.15",
-  "date": "2026-12-24T00:36:19.000Z",
-  "notes": "POS Plus 0.9.15 — au guichet Transfert & change, la Paie revient.\n\n**Paie au guichet** : avec le module Transfert & change, la Paie s'ouvre de nouveau à côté de la Comptabilité, quand votre forfait la contient. Vos salariés et vos bulletins sont restés en place.\n\n**Coffre** : un salaire ou une avance payés en espèces sortent du coffre du module ; annuler l'avance l'y remet. Par la banque ou le mobile money, le coffre ne bouge pas.\n\n.dmg Apple Silicon et Intel signés Developer ID et notarisés par Apple ; installateur NSIS Windows (binaire non signé, SmartScreen : Informations complémentaires > Exécuter quand même).",
+  "version": "0.9.16",
+  "date": "2026-12-24T14:39:34.000Z",
+  "notes": "POS Plus 0.9.16 — vos documents à votre façon, et un départ plus simple.\n\n**Modèles** : dans Paramètres → Modèles, vous réglez les documents de vos modules (factures, reçus, bons de livraison, ordonnances, feuilles de paie…) : masquer, renommer ou ajouter des champs.\n\n**Première visite** : une seule question, une configuration courte, et vous arrivez sur le bon écran. Les dettes du cahier se notent sans vente ni caisse ouverte.\n\n**Transfert & change** : un change est refusé si le coffre n'a pas la devise à remettre, pensez à saisir votre fonds de départ en devises. Annuler une opération demande désormais un droit à part ou la gestion du module.\n\n**Aussi** : permissions rangées par module ; nom, adresse et téléphone du commerce modifiables depuis la caisse ; les Paramètres ne se figent plus ; le bouton « Télécharger » de la mise à jour fonctionne de nouveau.\n\n.dmg Apple Silicon et Intel signés Developer ID et notarisés par Apple ; installateur NSIS Windows (binaire non signé, SmartScreen : Informations complémentaires > Exécuter quand même).",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/OKTRA/apps/releases/download/posoff-v0.9.15/POS-Plus_0.9.15_x64-setup.exe"
+      "url": "https://github.com/OKTRA/apps/releases/download/posoff-v0.9.16/POS-Plus_0.9.16_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/OKTRA/apps/releases/download/posoff-v0.9.15/POS-Plus_0.9.15_aarch64.dmg"
+      "url": "https://github.com/OKTRA/apps/releases/download/posoff-v0.9.16/POS-Plus_0.9.16_aarch64.dmg"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/OKTRA/apps/releases/download/posoff-v0.9.15/POS-Plus_0.9.15_x64.dmg"
+      "url": "https://github.com/OKTRA/apps/releases/download/posoff-v0.9.16/POS-Plus_0.9.16_x64.dmg"
     }
   }
 }
